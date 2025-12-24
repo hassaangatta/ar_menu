@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Burger",
+    "description": "Beef burger with frise",
+    "price": "Rs 650",
+    "model": "models/burger.glb"
+  },
+  {
+    "name": "Pizza",
+    "description": "Pizza Slice",
+    "price": "Rs 350",
+    "model": "models/pizza_slice.glb"
+  }
+]
